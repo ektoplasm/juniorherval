@@ -388,10 +388,9 @@ h2 {
 
 .timeline-item {
   position: relative;
-  display: grid;
-  grid-template-columns: 100px 1fr;
-  gap: 20px;
-  padding: 0 0 52px 28px;
+  display: block;
+  min-width: 0;
+  padding: 0 28px 52px;
 }
 
 .timeline-item:last-child { padding-bottom: 0; }
