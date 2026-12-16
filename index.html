@@ -1,508 +1,558 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Junior Herval — Software Developer focused on backend, web development, automation and AI-assisted engineering."
-    />
-    <meta name="author" content="Junior Herval" />
-    <meta name="theme-color" content="#0b0d10" />
-    <title>Junior Herval — Software Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/css/style.css" />
-  </head>
-  <body>
-    <div class="noise" aria-hidden="true"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <header class="site-header">
-      <nav class="nav container" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="Junior Herval home">
-          <span class="brand-mark">JH</span>
-          <span>Junior Herval</span>
-        </a>
+  <meta
+    name="description"
+    content="Junior Herval — Software Developer with 17+ years of experience in backend and full-stack development, software architecture, automation and digital solutions."
+  />
+  <meta name="author" content="Junior Herval" />
+  <meta name="theme-color" content="#0b0d10" />
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          <span></span><span></span>
-        </button>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Junior Herval — Software Developer" />
+  <meta
+    property="og:description"
+    content="Software Developer with 17+ years of experience building and evolving web applications, backend systems and automation solutions."
+  />
+  <meta
+    property="og:url"
+    content="https://ektoplasm.github.io/juniorherval/"
+  />
 
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#stack">Stack</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a class="nav-link-accent" href="#contact">Contact</a>
-        </div>
-      </nav>
-    </header>
+  <title>Junior Herval — Software Developer</title>
 
-    <main id="top">
-      <section class="hero section">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">
-              <span class="status-dot"></span> Software Developer
-            </p>
-            <h1>
-              Software engineering with <span>17+ years of experience.</span>
-            </h1>
-            <p class="hero-text">
-              Developer with 17+ years of experience across backend, web,
-              mobile, automation and modern software engineering.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#projects"
-                >View selected work <span>↗</span></a
-              >
-              <a class="button button-secondary" href="#contact"
-                >Get in touch</a
-              >
-            </div>
-            <div class="social-links">
-              <a
-                href="https://github.com/ektoplasm"
-                target="_blank"
-                rel="noopener noreferrer"
-                >GitHub ↗</a
-              >
-              <a
-                href="https://www.linkedin.com/in/juniorherval/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >LinkedIn ↗</a
-              >
-            </div>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Junior Herval home">
+        <span class="brand-mark">JH</span>
+        <span>Junior Herval</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="primary-navigation">
+        <a href="#about">About</a>
+        <a href="#stack">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-link-accent" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot"></span>
+            Software Developer
+          </p>
+
+          <h1>
+            Building software with
+            <span>17+ years of experience.</span>
+          </h1>
+
+          <p class="hero-text">
+            Software Developer experienced in designing, building and
+            evolving web applications, backend systems and automation
+            solutions. Focused on solving real problems with pragmatic
+            engineering.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              View selected work <span>↗</span>
+            </a>
+
+            <a class="button button-secondary" href="#contact">
+              Get in touch
+            </a>
           </div>
 
-          <div class="hero-terminal" aria-label="Developer profile">
-            <div class="terminal-bar">
-              <span></span><span></span><span></span>
-              <small>junior@dev:~</small>
-            </div>
-            <div class="terminal-body">
-              <p><span class="prompt">$</span> whoami</p>
-              <p class="terminal-output">Paulo Herval</p>
-              <p><span class="prompt">$</span> profile --focus</p>
-              <p class="terminal-output">AI-First Development</p>
-              <p class="terminal-output">Full Stack Engineering</p>
-              <p class="terminal-output">Automation &amp; RPA</p>
-              <p class="terminal-output">Performance &amp; Security</p>
-              <p><span class="prompt">$</span> experience</p>
-              <p class="terminal-output">
-                17+ years<span class="cursor"></span>
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section section-border">
-        <div class="container two-column">
-          <div>
-            <p class="section-kicker">01 / About</p>
-            <h2>Engineering with a pragmatic mindset.</h2>
-          </div>
-          <div class="section-copy">
-            <p>
-              I am a Full Stack Software Engineer with 17+ years of experience
-              in complex web and mobile projects, with strong experience in
-              government, corporate and institutional environments.
-            </p>
-            <p>
-              My core background is PHP, JavaScript and Java, complemented by
-              Python and C#. I have worked with Laravel, Vue.js, React, Next.js,
-              Angular, Quasar and a broad range of backend, database, cloud and
-              infrastructure technologies.
-            </p>
-            <p>
-              My engineering approach combines Clean Code, performance,
-              security, automation and AI-First development to build efficient,
-              scalable and maintainable solutions.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="stack" class="section section-border">
-        <div class="container">
-          <div class="section-heading">
-            <div>
-              <p class="section-kicker">02 / Stack</p>
-              <h2>Tools I use to build.</h2>
-            </div>
-            <p class="section-intro">
-              A broad stack shaped by years of working with different products,
-              teams and technical constraints.
-            </p>
-          </div>
-
-          <div class="stack-grid">
-            <article class="stack-card">
-              <span class="card-number">01</span>
-              <h3>Languages</h3>
-              <p>PHP, JavaScript, Java, Python, C#</p>
-            </article>
-            <article class="stack-card">
-              <span class="card-number">02</span>
-              <h3>Web &amp; Backend</h3>
-              <p>
-                Laravel, Symfony, Spring, CodeIgniter, Zend, Node.js, Next.js
-              </p>
-            </article>
-            <article class="stack-card">
-              <span class="card-number">03</span>
-              <h3>Frontend</h3>
-              <p>Vue.js, React, Angular, Quasar, jQuery, Bootstrap</p>
-            </article>
-            <article class="stack-card">
-              <span class="card-number">04</span>
-              <h3>Automation &amp; AI</h3>
-              <p>Selenium, beautifulsoup, UiPath Orchestrator, Pandas</p>
-            </article>
-            <article class="stack-card">
-              <span class="card-number">05</span>
-              <h3>Cloud &amp; Infrastructure</h3>
-              <p>AWS, Azure, Docker, Nginx, Apache, Kubernetes, GitLab CI/CD</p>
-            </article>
-            <article class="stack-card">
-              <span class="card-number">06</span>
-              <h3>Data &amp; Engineering</h3>
-              <p>MySQL, MariaDB, PostgreSQL, NoSQL, OpenSearch</p>
-            </article>
-            <article class="stack-card">
-              <span class="card-number">07</span>
-              <h3>AI Development</h3>
-              <p>Claude Code, Devin, Github Copilot</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section section-border">
-        <div class="container">
-          <div class="section-heading">
-            <div>
-              <p class="section-kicker">03 / Selected work</p>
-              <h2>Problems worth solving.</h2>
-            </div>
-            <p class="section-intro">
-              Recent projects that demonstrate my experience in backend, web,
-              mobile and automation development.
-            </p>
-          </div>
-
-          <div class="projects-list">
-            <article class="project">
-              <div class="project-index">01</div>
-              <div class="project-content">
-                <div class="project-top">
-                  <h3>Agora é Lei no Paraná</h3>
-                  <span class="project-type">Mobile / Public Sector</span>
-                </div>
-                <p>
-                  Mobile application developed for Assembleia Legislativa do
-                  Estado do Paraná, with Apache Cordova and a Laravel 7 backend.
-                  The work received national recognition in public-sector
-                  technology awards.
-                </p>
-                <ul class="tags">
-                  <li>Cordova</li>
-                  <li>Laravel 7</li>
-                  <li>Mobile</li>
-                  <li>Public Sector</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="project">
-              <div class="project-index">02</div>
-              <div class="project-content">
-                <div class="project-top">
-                  <h3>Portal da Transparência</h3>
-                  <span class="project-type"
-                    >Government / Web / Public Sector</span
-                  >
-                </div>
-                <p>
-                  Development and evolution of institutional and transparency
-                  portals for the Assembleia Legislativa do Estado do Paraná.
-                </p>
-                <ul class="tags">
-                  <li>Laravel</li>
-                  <li>Vue</li>
-                  <li>MySQL</li>
-                  <li>WordPress</li>
-                  <li>Public Sector</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="project">
-              <div class="project-index">03</div>
-              <div class="project-content">
-                <div class="project-top">
-                  <h3>Fintech Payments Platform</h3>
-                  <span class="project-type">Backend / Fintech</span>
-                </div>
-                <p>
-                  Maintenance and evolution of a Brazilian fintech payment
-                  platform using pure PHP, Docker and OpenSearch, with
-                  AI-assisted development.
-                </p>
-                <ul class="tags">
-                  <li>PHP 8.4</li>
-                  <li>Docker</li>
-                  <li>OpenSearch</li>
-                  <li>AI-First</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="project">
-              <div class="project-index">04</div>
-              <div class="project-content">
-                <div class="project-top">
-                  <h3>RPA with Python</h3>
-                  <span class="project-type">Automation</span>
-                </div>
-                <p>
-                  RPA solutions for a large Brazilian conglomerate using Python,
-                  to automate their business processes, applying generative AI
-                  to accelerate development and improve code quality.
-                </p>
-                <ul class="tags">
-                  <li>Python</li>
-                  <li>Selenium</li>
-                  <li>beautifulsoup</li>
-                  <li>UiPath</li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="experience" class="section section-border">
-        <div class="container two-column">
-          <div class="section-intro">
-            <span class="section-label">04 / EXPERIENCE</span>
-            <h2>17+ years of building and evolving digital solutions.</h2>
-          </div>
-          
-<div class="timeline">
-
-  <!-- DB1 ITÊNEX -->
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <span class="timeline-date">JUL 2025 — DEC 2026</span>
-
-      <h3>Software Developer</h3>
-      <h4>DB1 Itênex</h4>
-
-      <p>
-        System maintenance and evolution, working on production
-        incidents and improving business functionalities and processes.
-        Worked in an environment without dedicated QA engineers, with
-        a mandatory testing culture (unit, integration, regression,
-        and end-to-end tests) and code reviews.
-      </p>
-
-      <ul>
-        <li>
-          <strong>Live Ops:</strong>
-          Identify, analyze, and resolve production incidents in
-          real time, minimizing their impact on end users and
-          ensuring business continuity.
-        </li>
-        <li>
-          <strong>Product Evolution:</strong>
-          Refine business workflows, implement new features
-          across different stages of the user journey, and
-          refactor existing processes.
-        </li>
-        <li>
-          <strong>RPA:</strong>
-          Replace manual tasks through automated system access,
-          data retrieval, form completion, and report generation.
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- DEVELCODE -->
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <span class="timeline-date">SEP 2023 — JAN 2025</span>
-
-      <h3>Full Stack Developer</h3>
-      <h4>Develcode</h4>
-
-      <p>
-        Development, maintenance, and evolution of digital solutions,
-        from requirements gathering through deployment.
-      </p>
-
-      <ul>
-        <li>
-          <strong>Asset Management:</strong>
-          Maintained and enhanced an open-source solution,
-          adapting its features to the client's specific
-          business processes.
-        </li>
-        <li>
-          <strong>Corporate Website:</strong>
-          Led the website project for a nonprofit organization
-          affiliated with a large company, from information
-          gathering and technical planning to development.
-        </li>
-        <li>
-          <strong>Content Portal:</strong>
-          Participated in the development and maintenance
-          of a content publishing and management platform.
-        </li>
-        <li>
-          <strong>RPA:</strong>
-          Automated the synchronization of Zoom meeting
-          recordings, organizing them within the client's
-          cloud directory structure.
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- META -->
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <span class="timeline-date">JAN 2022 — SEP 2023</span>
-
-      <h3>Full Stack Developer</h3>
-      <h4>Meta Serviços e Consultoria de TI</h4>
-
-      <p>
-        Digital solutions for an agricultural cooperative,
-        including member relationship management systems
-        and e-commerce platforms.
-      </p>
-
-      <ul>
-        <li>
-          <strong>Member Portal:</strong>
-          Participated in building a portal where cooperative
-          members can view and settle outstanding debts,
-          digitizing financial processes.
-        </li>
-        <li>
-          <strong>Technical Leadership:</strong>
-          Mentored junior developers, conducted code reviews,
-          supported architectural decisions, and monitored
-          tasks according to project timelines.
-        </li>
-        <li>
-          <strong>E-commerce:</strong>
-          Maintained and enhanced the existing platform
-          and participated in building and deploying a new one,
-          including the development of specialized plugins.
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- LEGISLATIVE ASSEMBLY OF PARANÁ -->
-  <div class="timeline-item">
-    <div class="timeline-dot"></div>
-    <div class="timeline-content">
-      <span class="timeline-date">MAR 2011 — JAN 2022</span>
-
-      <h3>Full Stack Developer</h3>
-      <h4>Legislative Assembly of Paraná</h4>
-
-      <p>
-        Sole developer on the team, responsible for the design,
-        development, maintenance, and evolution of the institution's
-        digital solutions, including database administration.
-      </p>
-
-      <ul>
-        <li>
-          <strong>End-to-End Development:</strong>
-          Led projects from requirements gathering through delivery,
-          defining solutions and technologies and aligning them
-          with stakeholders.
-        </li>
-        <li>
-          <strong>Corporate Website:</strong>
-          Designed and developed the Assembly's official website,
-          its primary public information channel.
-        </li>
-        <li>
-          <strong>Transparency Portal:</strong>
-          Designed and developed the platform, expanding public
-          access to institutional data.
-        </li>
-        <li>
-          <strong>Agora é Lei no Paraná App:</strong>
-          Developed the application that facilitates public
-          access to state legislation, earning 1st Place at
-          the Redes WeGov Award (2019) and an Honorable Mention
-          at the e-Gov Award (2017).
-        </li>
-      </ul>
-    </div>
-  </div>
-
-</div>
-
-        </div>
-      </section>
-
-      <section id="contact" class="section contact-section">
-        <div class="container contact-card">
-          <div>
-            <p class="section-kicker">05 / Contact</p>
-            <h2>Have a problem to solve?</h2>
-            <p>
-              Software engineering, automation, AI-First development and complex
-              web solutions.
-            </p>
-          </div>
-          <div class="contact-actions">
+          <div class="social-links">
             <a
-              class="button button-primary"
+              href="https://github.com/ektoplasm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+
+            <a
               href="https://www.linkedin.com/in/juniorherval/"
               target="_blank"
               rel="noopener noreferrer"
-              >Connect on LinkedIn ↗</a
             >
-            <a class="button button-secondary" href="mailto:pshsj.dev@gmail.com"
-              >Email me ↗</a
-            >
+              LinkedIn ↗
+            </a>
           </div>
         </div>
-      </section>
-    </main>
 
-    <footer class="footer">
-      <div class="container footer-inner">
-        <span>© <span id="year"></span> Junior Herval</span>
-        <span>Software Developer</span>
-        <a href="#top">Back to top ↑</a>
+        <div class="hero-terminal" aria-label="Developer profile">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <small>junior@dev:~</small>
+          </div>
+
+          <div class="terminal-body">
+            <p><span class="prompt">$</span> whoami</p>
+            <p class="terminal-output">Junior Herval</p>
+
+            <p><span class="prompt">$</span> profile --focus</p>
+            <p class="terminal-output">Backend Engineering</p>
+            <p class="terminal-output">Full Stack Development</p>
+            <p class="terminal-output">Automation &amp; RPA</p>
+            <p class="terminal-output">AI-Assisted Development</p>
+
+            <p><span class="prompt">$</span> experience</p>
+            <p class="terminal-output">
+              17+ years<span class="cursor"></span>
+            </p>
+          </div>
+        </div>
+
       </div>
-    </footer>
+    </section>
 
-    <script src="assets/js/main.js"></script>
-  </body>
+    <!-- About -->
+    <section id="about" class="section section-border">
+      <div class="container two-column">
+
+        <div>
+          <p class="section-kicker">01 / About</p>
+          <h2>Engineering with a pragmatic mindset.</h2>
+        </div>
+
+        <div class="section-copy">
+          <p>
+            I am a Software Developer with over 17 years of experience
+            working on web applications, backend systems, mobile
+            solutions and business process automation.
+          </p>
+
+          <p>
+            Throughout my career, I have worked in government,
+            corporate and institutional environments, contributing
+            to projects from requirements gathering and technical
+            decisions to implementation, maintenance and production
+            support.
+          </p>
+
+          <p>
+            My strongest technical background is in PHP, JavaScript
+            and Java, complemented by experience with Python and
+            other technologies. I value maintainable code, thoughtful
+            technical decisions, continuous improvement and the
+            practical use of automation and AI in software development.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="stack" class="section section-border">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">02 / Technical skills</p>
+            <h2>Tools I use to build.</h2>
+          </div>
+
+          <p class="section-intro">
+            A diverse technical background shaped by different
+            projects, teams, business requirements and engineering
+            challenges.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+
+          <article class="stack-card">
+            <span class="card-number">01</span>
+            <h3>Languages</h3>
+            <p>PHP, JavaScript, Java, Python, C#</p>
+          </article>
+
+          <article class="stack-card">
+            <span class="card-number">02</span>
+            <h3>Backend &amp; Frameworks</h3>
+            <p>
+              Laravel, Symfony, Spring, CodeIgniter, Zend,
+              Node.js, Next.js, Struts, Hibernate
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <span class="card-number">03</span>
+            <h3>Frontend</h3>
+            <p>
+              Vue.js, React, Angular, Quasar, jQuery,
+              Bootstrap
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <span class="card-number">04</span>
+            <h3>Automation &amp; Testing</h3>
+            <p>
+              Selenium, BeautifulSoup, UiPath, Pandas,
+              automated testing
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <span class="card-number">05</span>
+            <h3>Cloud &amp; Infrastructure</h3>
+            <p>
+              AWS, Azure, Docker, Kubernetes, Nginx,
+              Apache, GitLab CI/CD
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <span class="card-number">06</span>
+            <h3>Databases</h3>
+            <p>
+              MySQL, MariaDB, PostgreSQL, SQLite,
+              NoSQL, OpenSearch
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <span class="card-number">07</span>
+            <h3>AI Development</h3>
+            <p>
+              Claude, Claude Code, GitHub Copilot,
+              AI-assisted development
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="projects" class="section section-border">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">03 / Selected work</p>
+            <h2>Problems worth solving.</h2>
+          </div>
+
+          <p class="section-intro">
+            A selection of projects involving public services,
+            financial systems, web platforms and business automation.
+          </p>
+        </div>
+
+        <div class="projects-list">
+
+          <article class="project">
+            <div class="project-index">01</div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <h3>Agora é Lei no Paraná</h3>
+                <span class="project-type">
+                  Mobile / Public Sector
+                </span>
+              </div>
+
+              <p>
+                Contributed to the conception and development of a
+                mobile application for the Paraná State Legislative
+                Assembly. The project brought legislative information
+                to a mobile platform and received national recognition:
+                first place at the 2019 Redes WeGov Award and an
+                honorable mention at the 2017 e-Gov Award.
+              </p>
+
+              <ul class="tags">
+                <li>Apache Cordova</li>
+                <li>Laravel 7</li>
+                <li>Mobile</li>
+                <li>Public Sector</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">02</div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <h3>Institutional &amp; Transparency Portals</h3>
+                <span class="project-type">
+                  Web / Government
+                </span>
+              </div>
+
+              <p>
+                Worked on the development and evolution of institutional
+                and transparency portals for the Paraná State Legislative
+                Assembly. The work involved understanding requirements,
+                defining technical solutions and maintaining systems
+                used to publish institutional information.
+              </p>
+
+              <ul class="tags">
+                <li>Laravel</li>
+                <li>Vue.js</li>
+                <li>MySQL</li>
+                <li>WordPress</li>
+                <li>Public Sector</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">03</div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <h3>Fintech Payments Platform</h3>
+                <span class="project-type">
+                  Backend / Fintech
+                </span>
+              </div>
+
+              <p>
+                Maintained and evolved a Brazilian fintech payment
+                platform, working on payment workflows, production
+                support, new functionality and improvements to existing
+                processes. Focused on operational stability and
+                continuous delivery, using an AI-First development
+                approach.
+              </p>
+
+              <ul class="tags">
+                <li>PHP 8.4</li>
+                <li>Docker</li>
+                <li>OpenSearch</li>
+                <li>AI-First</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">04</div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <h3>Business Process Automation</h3>
+                <span class="project-type">
+                  Automation / RPA
+                </span>
+              </div>
+
+              <p>
+                Developed RPA solutions to replace repetitive manual
+                operations, automating system navigation, information
+                retrieval, form submissions and report generation.
+                The goal was to reduce manual effort and make recurring
+                business processes more efficient.
+              </p>
+
+              <ul class="tags">
+                <li>Python</li>
+                <li>Selenium</li>
+                <li>BeautifulSoup</li>
+                <li>UiPath</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section-border">
+      <div class="container two-column">
+
+        <div>
+          <p class="section-kicker">04 / Experience</p>
+          <h2>17+ years of building and evolving software.</h2>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+
+            <div>
+              <p class="timeline-label">
+                Jul 2025 — Dec 2026
+              </p>
+
+              <h3>Software Developer · DB1 Global Software</h3>
+
+              <p>
+                Worked on the maintenance and evolution of a fintech
+                payment platform, contributing to payment flow
+                improvements, new features, refactoring and production
+                support. Also developed RPA solutions to automate
+                repetitive business operations.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+
+            <div>
+              <p class="timeline-label">
+                Sep 2023 — Jan 2025
+              </p>
+
+              <h3>Senior Full Stack Developer · Develcode</h3>
+
+              <p>
+                Worked on system maintenance and evolution, adapting
+                an open-source asset management platform to client
+                requirements. Also contributed to the conception and
+                development of an institutional portal and an
+                automation solution for organizing recorded meetings.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+
+            <div>
+              <p class="timeline-label">
+                Jan 2022 — Sep 2023
+              </p>
+
+              <h3>Full Stack Developer · Meta</h3>
+
+              <p>
+                Developed and maintained web platforms for a
+                cooperative, including a member portal for debt
+                settlement and e-commerce systems. Supported junior
+                developers through code reviews, technical guidance
+                and task organization.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+
+            <div>
+              <p class="timeline-label">
+                Mar 2011 — Jan 2022
+              </p>
+
+              <h3>Full Stack Developer · Paraná State Legislative Assembly</h3>
+
+              <p>
+                Responsible for the development and database
+                management of institutional systems, including
+                the institutional portal, Transparency Portal and
+                the Agora é Lei no Paraná mobile application.
+                Participated in the complete development process,
+                from requirements gathering and technical decisions
+                to implementation.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card">
+
+        <div>
+          <p class="section-kicker">05 / Contact</p>
+
+          <h2>Have a problem to solve?</h2>
+
+          <p>
+            I am open to new opportunities and conversations about
+            software development, backend engineering, automation
+            and challenging projects.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a
+            class="button button-primary"
+            href="https://www.linkedin.com/in/juniorherval/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Connect on LinkedIn ↗
+          </a>
+
+          <a
+            class="button button-secondary"
+            href="mailto:pshsj.dev@gmail.com"
+          >
+            Email me ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>
+        © <span id="year"></span> Junior Herval
+      </span>
+
+      <span>Software Developer</span>
+
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
