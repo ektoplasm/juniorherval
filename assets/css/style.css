@@ -384,13 +384,40 @@ h2 {
   transform: translate(2px, -2px);
 }
 
-.timeline { border-left: 1px solid var(--line); }
+.timeline {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
 
 .timeline-item {
   position: relative;
   display: block;
   min-width: 0;
+  width: 100%;
   padding: 0 28px 52px;
+}
+
+.timeline-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.timeline-content p,
+.timeline-content li {
+  overflow-wrap: break-word;
+}
+
+.timeline-content ul {
+  padding-left: 20px;
+}
+
+.timeline-content li {
+  margin-bottom: 10px;
+}
+
+.timeline-content strong {
+  font-weight: 700;
 }
 
 .timeline-item:last-child { padding-bottom: 0; }
